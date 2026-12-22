@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@theme{--color-leaf:#087549;--color-ink:#132e24;--color-muted:#596e65;--color-line:#dce6df;--color-mint:#e6f7eb}
+body{background:#f7f9f6;color:var(--color-ink);font:16px/1.6 "Noto Sans Bengali Variable",sans-serif}
+.wrap{width:min(1152px,92%);margin:auto}
+h1,h2,h3{font-weight:750;line-height:1.35}
+h1{font-size:clamp(30px,4vw,52px);letter-spacing:-.035em}h2{font-size:clamp(23px,3vw,32px)}h3{font-size:19px}
+button,select{cursor:pointer}button:disabled{opacity:.6}
+a,button{transition:.2s}svg{width:18px;height:18px}
+.btn{@apply rounded-lg bg-leaf text-white inline-flex gap-2 items-center justify-center px-4 py-2.5 font-semibold hover:bg-emerald-900}
+.light{@apply bg-white text-leaf border border-line hover:bg-mint}
+.card{@apply rounded-2xl bg-white border border-line}
+input,select{@apply rounded-lg border border-line bg-white px-3 py-2}
+input{width:100%;display:block;margin-top:5px}
+:focus-visible{outline:3px solid #e39a27;outline-offset:2px}
