@@ -1,1 +1,4 @@
-export default {devIndicators:false,serverExternalPackages:["pg","better-auth"]}
+export default {
+  devIndicators: false,
+  serverExternalPackages: ["pg"],
+};
