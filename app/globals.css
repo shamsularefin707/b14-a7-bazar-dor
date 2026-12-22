@@ -12,3 +12,6 @@ a,button{transition:.2s}svg{width:18px;height:18px}
 input,select{@apply rounded-lg border border-line bg-white px-3 py-2}
 input{width:100%;display:block;margin-top:5px}
 :focus-visible{outline:3px solid #e39a27;outline-offset:2px}
+.ticker{animation:move 160s linear infinite}.ticker:hover{animation-play-state:paused}@keyframes move{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker{animation:none}}
+@media(max-width:480px){header .btn{padding:8px 10px}}
