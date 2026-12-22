@@ -15,3 +15,4 @@ input{width:100%;display:block;margin-top:5px}
 .ticker{animation:move 160s linear infinite}.ticker:hover{animation-play-state:paused}@keyframes move{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.ticker{animation:none}}
 @media(max-width:480px){header .btn{padding:8px 10px}}
+td,th{padding:14px clamp(6px,1.5vw,20px)}
